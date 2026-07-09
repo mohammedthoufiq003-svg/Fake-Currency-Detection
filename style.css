@@ -1,0 +1,80 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+}
+
+.navbar{
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(8px);
+}
+
+h2{
+    font-weight:700;
+    color:#0d6efd;
+}
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+.btn-primary{
+    border-radius:10px;
+    padding:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:scale(1.03);
+}
+
+img{
+    border-radius:15px;
+    margin-top:15px;
+}
+
+footer{
+    color:white;
+    font-weight:500;
+}
+
+.badge{
+    font-size:18px;
+    border-radius:12px;
+}
+
+.shadow-lg{
+    box-shadow:0 10px 30px rgba(0,0,0,.25)!important;
+}
+
+.container{
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
